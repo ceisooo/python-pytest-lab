@@ -1,3 +1,3 @@
-Мал?н?чева Альона Владислав?вна 
-Група: СУ-51 
-Primary engineer tool: Pytest and documentation
+╠ры│э│ўхтр └ы№юэр ┬ырфшёырт│тэр
+├Ёєяр: ╤╙-51
+Primary engineer tool: Coffee, Pytest, and Git
